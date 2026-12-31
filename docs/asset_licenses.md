@@ -1,6 +1,6 @@
 # Asset licenses and API terms
 
-The released 700 case records derive from Chinese MedQA. The upstream repository supplies the MIT license (Copyright 2022 Di Jin); LICENSE_MedQA.txt in the data package preserves that notice. Source: https://github.com/jind11/MedQA ; license: https://github.com/jind11/MedQA/blob/master/LICENSE . The source paper is Di Jin et al., Applied Sciences 11(14):6421 (2021), https://doi.org/10.3390/app11146421 .
+This benchmark comprises 700 Chinese-language simulated clinical cases, primarily derived from the MedQA, MedQA Extended, NEJM, NEJM Extended, and MIMIC-IV simulation datasets released by MedAgentSim. The MedQA source label in the released files does not distinguish these upstream sources. The MedQA repository supplies the MIT license (Copyright 2022 Di Jin); LICENSE_MedQA.txt in the data package preserves that notice. Source: https://github.com/jind11/MedQA ; license: https://github.com/jind11/MedQA/blob/master/LICENSE . The source paper is Di Jin et al., Applied Sciences 11(14):6421 (2021), https://doi.org/10.3390/app11146421 .
 
 Project-added code, schemas, documentation and process derivatives retain the supplied CC BY-NC-SA 4.0 license: https://creativecommons.org/licenses/by-nc-sa/4.0/ . The upstream MIT license continues to apply to the MedQA source text.
 
